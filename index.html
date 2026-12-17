@@ -45,12 +45,17 @@ tr:last-child th,tr:last-child td{border-bottom:0}
  .none{margin:0 8px 10px;font-size:11px;padding:8px}
  table{font-size:12px} th,td{padding:8px 7px} th{width:24%;font-size:11px}
 }
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 10px 10px}
+.vids figure{margin:0}.vids video,.vids iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:10px;background:#000;display:block}
+.vids video.wide{aspect-ratio:16/9}.vids .full{grid-column:1/-1}
+.vids figcaption{font-size:11px;color:var(--mute);padding:3px 2px 0}
+@media(max-width:640px){.vids{grid-template-columns:1fr;padding:0 6px 6px}.vids figcaption{font-size:10px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <h1>Ski goggles on faces</h1>
-<p class="sub">findway vs MXJ Gear MXJ227, same silver-lens look, shown on real people and models.</p>
+<p class="sub">findway vs MXJ Gear MXJ227, videos and photos of each pair being worn, side by side.</p>
 
 <div class="cols">
  <div class="card a">
@@ -61,11 +66,12 @@ tr:last-child th,tr:last-child td{border-bottom:0}
    <div class="meta">4.6★ · 433 reviews</div>
    <a href="https://www.amazon.com/dp/B08GFCG91Y?th=1" target="_blank" rel="noopener">View on Amazon →</a>
   </div>
-  <div class="sec">Real people (TikTok)</div>
-  <div class="gal">
-   <figure><a href="https://www.tiktok.com/@alexis_huelsmann/video/7344533809594895658" target="_blank" rel="noopener"><img src="img/v_alexis_huelsmann.jpg" alt="findway goggles on snowboarder" data-nolb></a><figcaption>@alexis_huelsmann · tap to watch</figcaption></figure>
-   <figure><a href="https://www.tiktok.com/@brook_plyler/video/7710294426186304781" target="_blank" rel="noopener"><img src="img/v_brook_plyler.jpg" alt="findway goggles on TikTok creator" data-nolb></a><figcaption>@brook_plyler · tap to watch</figcaption></figure>
-   <figure><a href="https://www.tiktok.com/@findway.official/video/7324619697104637230" target="_blank" rel="noopener"><img src="img/v_findway.official.jpg" alt="findway pink goggles on face" data-nolb></a><figcaption>@findway.official · tap to watch</figcaption></figure>
+  <div class="sec">Videos on faces</div>
+  <div class="vids">
+   <figure><iframe src="https://www.tiktok.com/player/v1/7344533809594895658?controls=1&music_info=0&description=0&rel=0" allow="fullscreen" loading="lazy"></iframe><figcaption>@alexis_huelsmann on TikTok</figcaption></figure>
+   <figure><iframe src="https://www.tiktok.com/player/v1/7324619697104637230?controls=1&music_info=0&description=0&rel=0" allow="fullscreen" loading="lazy"></iframe><figcaption>@findway.official on TikTok</figcaption></figure>
+   <figure><iframe src="https://www.tiktok.com/player/v1/7710294426186304781?controls=1&music_info=0&description=0&rel=0" allow="fullscreen" loading="lazy"></iframe><figcaption>@brook_plyler on TikTok</figcaption></figure>
+   <figure><video src="vid/fw_2.mp4" poster="vid/fw_2.jpg" controls playsinline preload="none" class="wide"></video><figcaption>findway's Amazon video (on a helmet)</figcaption></figure>
   </div>
   <div class="sec">Brand photos</div>
   <div class="gal">
@@ -82,8 +88,12 @@ tr:last-child th,tr:last-child td{border-bottom:0}
    <div class="meta">4.4★ · 55 reviews</div>
    <a href="https://www.amazon.com/dp/B0FPQJNV34?th=1" target="_blank" rel="noopener">View on Amazon →</a>
   </div>
-  <div class="sec">Real people (TikTok)</div>
-  <div class="none">No TikTok videos of this exact model found yet; it's a newer, smaller listing.</div>
+  <div class="sec">Videos on faces (Amazon)</div>
+  <div class="vids">
+   <figure class="full"><video src="vid/mx_1.mp4" poster="vid/mx_1.jpg" controls playsinline preload="none" class="wide"></video><figcaption>Trying on every colour (MXJ's Amazon video)</figcaption></figure>
+   <figure class="full"><video src="vid/mx_2.mp4" poster="vid/mx_2.jpg" controls playsinline preload="none" class="wide"></video><figcaption>Two people on the slope (MXJ's Amazon video)</figcaption></figure>
+   <figure class="full"><video src="vid/mx_3.mp4" poster="vid/mx_3.jpg" controls playsinline preload="none" class="wide"></video><figcaption>Close-up unboxing (Amazon review video)</figcaption></figure>
+  </div>
   <div class="sec">Brand photos</div>
   <div class="gal">
    <figure><img src="img/mx9.jpg" alt="MXJ227 on woman with white helmet"><figcaption>White helmet</figcaption></figure>
